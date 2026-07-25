@@ -1,5 +1,9 @@
 .DS_Store
 .local/
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
 .venv/
 __pycache__/
 *.pyc
